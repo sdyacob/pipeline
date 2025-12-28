@@ -1,7 +1,7 @@
 name: CI pipeline
 
 on:
-   push:
+  push:
     branches: [ main ]
 
 jobs:
@@ -15,9 +15,9 @@ jobs:
       - name: set up Node.js
         uses: actions/setup-node@v3
         with:
-          node-version: '16
+          node-version: '16'
 
-      - name: install dependancies
+      - name: install dependencies
         run: npm install
 
       - name: run tests
